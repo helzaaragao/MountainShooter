@@ -8,7 +8,7 @@ from code.Const import WIN_WIDTH, COLOR_ORANGE, COLOR_WHITE, MENU_OPTION, COLOR_
 class Menu: 
     def __init__(self, window):
         self.window = window
-        self.surf = pygame.image.load('./assets/MenuBg.png') #object for representing images
+        self.surf = pygame.image.load('./assets/MenuBg.png').convert_alpha() #object for representing images
         self.rect = self.surf.get_rect(left=0, top=0) #desenhar no retangulo
     def run (self): 
         #antes do loop, a música
